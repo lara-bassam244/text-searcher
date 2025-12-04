@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(230, 230, 230);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.page-container {
+    max-width: 80%;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+input {
+    width: 80%;
+    padding: 8px 7px;
+}
+
+.count span {
+    font-weight: bolder;
+}
+
+.article-card span {
+    font-style: italic;
+}
+
+.content p {
+    width: 80%;
+}
+
+.article-card {
+    border-bottom: 2px solid rgb(197, 197, 197);
+    width: 80%;
+}
